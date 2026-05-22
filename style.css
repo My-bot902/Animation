@@ -1,0 +1,61 @@
+/* CSS Styling & Animation */
+.neon-btn {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: #111;
+  color: #00f3ff;
+  border: 2px solid #00f3ff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.neon-btn:hover {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 5px #00f3ff, 0 0 10px #00f3ff;
+  }
+  50% {
+    box-shadow: 0 0 20px #00f3ff, 0 0 30px #00f3ff;
+  }
+  100% {
+    box-shadow: 0 0 5px #00f3ff, 0 0 10px #00f3ff;
+  }
+}
+/* CSS Styling & Animation */
+.typing-container {
+  display: inline-block;
+}
+
+.typing-text {
+  font-family: monospace;
+  font-size: 32px;
+  white-space: nowrap;
+  overflow: hidden;
+  color: white;
+  border-right: 3px solid #ff007f;
+  width: 0;
+  animation: typing 3.5s steps(14) forwards, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: #ff007f; }
+}
+/* CSS Reset for Fullscreen Canvas */
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #05050a;
+}
+canvas {
+  display: block;
+}
